@@ -10,7 +10,7 @@ Earn the **Multi-Agent AI Solutions Expert** certification: architect, build, ev
 | Level | Expert (new in 2026; beta July 2026, general availability planned for September 2026) |
 | Prerequisite | None listed in the study guide. Confirm on the exam page. |
 | Study guide updated | 2026-11-30 |
-| Time needed | ~8 weeks part-time (faster after AZ-305 / AZ-400) |
+| Time needed | ~8 weeks part-time (faster after AZ-305 / AZ-401) |
 
 ## Skills measured
 
@@ -34,7 +34,7 @@ Earn the **Multi-Agent AI Solutions Expert** certification: architect, build, ev
 ## Background you need first
 - **Python or C#** at a comfortable level (the exam is developer-focused)
 - LLM basics: prompts, tokens, embeddings, RAG, function/tool calling
-- Azure basics from AZ-104; security/identity from AZ-305; CI/CD from AZ-400
+- Azure basics from AZ-104; security/identity from AZ-305; CI/CD and agentic DevOps from AZ-401
 
 ## 📚 How to learn (8-week plan)
 

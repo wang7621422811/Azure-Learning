@@ -25,7 +25,7 @@ Samples: https://github.com/microsoft/agent-framework
 ## Secure, govern, deploy
 - [ ] Use managed identity instead of API keys
 - [ ] Enable content safety filters; test a prompt-injection attempt
-- [ ] Deploy the multi-agent app with a CI/CD pipeline (reuse AZ-400 skills)
+- [ ] Deploy the multi-agent app with a CI/CD pipeline (reuse AZ-401 skills)
 
 ## 🏁 Capstone
 - [ ] Build a multi-agent solution of your own design (e.g. "customer support crew" or "Azure cost-review assistant"): architecture diagram, code in this repo, evaluation results, deployment pipeline

@@ -2,7 +2,7 @@
 
 ## 🎯 Goal
 
-Earn **Microsoft Certified: Azure Administrator Associate (AZ-104)**, the required associate certification for **AZ-305** and the usual prerequisite for **AZ-400**.
+Earn **Microsoft Certified: Azure Administrator Associate (AZ-104)**, the required associate certification for **AZ-305** and one of the two qualifying exams Microsoft's launch blog lists for **AZ-401** (the other is GH-300).
 
 AZ-900 is optional. Take it only if Azure is completely new to you.
 
